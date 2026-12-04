@@ -24,12 +24,26 @@ const projectsData = {
             '',
         ],
         link: 'https://github.com/emanuelmartinslima/Projeto-Educahost',
-        integrantes: [
-            { name: 'Emanuel Lima', linkedin: 'https://www.linkedin.com/in/emanuel-lima-dev/' },
-            { name: 'Felipe da Silva Moreno', linkedin: 'https://www.linkedin.com/in/felipe-moreno99/' },
-            { name: 'Milene Santos', linkedin: 'https://www.linkedin.com/in/milene-santos/' },
-            { name: 'Ricardo Campos', linkedin: 'https://www.linkedin.com/in/ricardo-palma-garcia-de-campos-07b0642b2/' },
-            { name: 'Viviane Silva', linkedin: 'https://www.linkedin.com/in/viviane-rezende-silva-36419913a/' }
+        integrantes: [{
+                name: 'Emanuel Lima',
+                linkedin: 'https://www.linkedin.com/in/emanuel-lima-dev/'
+            },
+            {
+                name: 'Felipe da Silva Moreno',
+                linkedin: 'https://www.linkedin.com/in/felipe-moreno99/'
+            },
+            {
+                name: 'Milene Santos',
+                linkedin: 'https://www.linkedin.com/in/milene-santos/'
+            },
+            {
+                name: 'Ricardo Campos',
+                linkedin: 'https://www.linkedin.com/in/ricardo-palma-garcia-de-campos-07b0642b2/'
+            },
+            {
+                name: 'Viviane Silva',
+                linkedin: 'https://www.linkedin.com/in/viviane-rezende-silva-36419913a/'
+            }
         ]
     },
 
@@ -49,12 +63,26 @@ const projectsData = {
             ''
         ],
         link: 'https://github.com/emanuelmartinslima/ProjetoPI2-Sagrado-Sistema',
-        integrantes: [
-            { name: 'Emanuel Lima', linkedin: 'https://www.linkedin.com/in/emanuel-lima-dev/' },
-            { name: 'Felipe da Silva Moreno', linkedin: 'https://www.linkedin.com/in/felipe-moreno99/' },
-            { name: 'Milene Santos', linkedin: 'https://www.linkedin.com/in/milene-santos/' },
-            { name: 'Ricardo Campos', linkedin: 'https://www.linkedin.com/in/ricardo-palma-garcia-de-campos-07b0642b2/' },
-            { name: 'Viviane Silva', linkedin: 'https://www.linkedin.com/in/viviane-rezende-silva-36419913a/' }
+        integrantes: [{
+                name: 'Emanuel Lima',
+                linkedin: 'https://www.linkedin.com/in/emanuel-lima-dev/'
+            },
+            {
+                name: 'Felipe da Silva Moreno',
+                linkedin: 'https://www.linkedin.com/in/felipe-moreno99/'
+            },
+            {
+                name: 'Milene Santos',
+                linkedin: 'https://www.linkedin.com/in/milene-santos/'
+            },
+            {
+                name: 'Ricardo Campos',
+                linkedin: 'https://www.linkedin.com/in/ricardo-palma-garcia-de-campos-07b0642b2/'
+            },
+            {
+                name: 'Viviane Silva',
+                linkedin: 'https://www.linkedin.com/in/viviane-rezende-silva-36419913a/'
+            }
         ]
 
     },
@@ -62,7 +90,7 @@ const projectsData = {
         title: 'EcoBalance',
         period: '3º semestre · Site · Finalizado',
         description: 'Site que calcula a pegada de carbono individual (energia, transporte, gás e alimentação) e sugere hábitos mais sustentáveis com gamificação.',
-        images: ['../assets/terceiro_semestre/Ecobalance_site_inicio.png', '../assets/terceiro_semestre/Ecobalance_site_login.png', '../assets/terceiro_semestre/Ecobalance_site_alimento.png', '../assets/terceiro_semestre/Ecobalance_site_transporte.png', '../assets/terceiro_semestre/Ecobalance_site_resultados.png', '../assets/terceiro_semestre/Ecobalance_site_sugestoes.png',],
+        images: ['../assets/terceiro_semestre/Ecobalance_site_inicio.png', '../assets/terceiro_semestre/Ecobalance_site_login.png', '../assets/terceiro_semestre/Ecobalance_site_alimento.png', '../assets/terceiro_semestre/Ecobalance_site_transporte.png', '../assets/terceiro_semestre/Ecobalance_site_resultados.png', '../assets/terceiro_semestre/Ecobalance_site_sugestoes.png', ],
         skills: ['MongoDB', 'React.js', 'Node.js', 'HTML', 'CSS', 'Javascript', 'Figma', 'Diagramas UML', 'Scrum'],
         fullDetails: [{
                 text: 'ODS 12: Consumo e produção responsáveis',
@@ -85,16 +113,30 @@ const projectsData = {
             '',
             'Esse projeto foi realizado no terceiro semestre do curso de Desenvolvimento de Software Multiplataforma na Fatec Zona Leste, no primeiro semestre de 2025. A interface foi prototipada no Figma e a arquitetura estruturada por meio de diagramas UML. Adotamos o Scrum como metodologia ágil, com reuniões e apresentações com stakeholders (turma e professor) a cada 15 dias. Também foram utilizados React.js, Node.js, MongoDB, Render e Vercel para o desenvolvimento e o deploy.',
             'Meu papel no projeto: fiquei responsável pela pesquisa e mapeamento dos fatores de emissão de CO2, cobrindo desde as médias globais até os índices individuais de transporte, alimentação e consumo de gás. Participei ativamente da gestão e organização do backlog, das reuniões de alinhamento e das apresentações quinzenais para os stakeholders, além de atuar diretamente na elaboração dos protótipos e da documentação do sistema.',
-   
+
             ''
         ],
         link: 'https://github.com/littlerichard01/EcoBalance',
-        integrantes: [
-            { name: 'Emanuel Lima', linkedin: 'https://www.linkedin.com/in/emanuel-lima-dev/' },
-            { name: 'Felipe da Silva Moreno', linkedin: 'https://www.linkedin.com/in/felipe-moreno99/' },
-            { name: 'Milene Santos', linkedin: 'https://www.linkedin.com/in/milene-santos/' },
-            { name: 'Ricardo Campos', linkedin: 'https://www.linkedin.com/in/ricardo-palma-garcia-de-campos-07b0642b2/' },
-            { name: 'Viviane Silva', linkedin: 'https://www.linkedin.com/in/viviane-rezende-silva-36419913a/' }
+        integrantes: [{
+                name: 'Emanuel Lima',
+                linkedin: 'https://www.linkedin.com/in/emanuel-lima-dev/'
+            },
+            {
+                name: 'Felipe da Silva Moreno',
+                linkedin: 'https://www.linkedin.com/in/felipe-moreno99/'
+            },
+            {
+                name: 'Milene Santos',
+                linkedin: 'https://www.linkedin.com/in/milene-santos/'
+            },
+            {
+                name: 'Ricardo Campos',
+                linkedin: 'https://www.linkedin.com/in/ricardo-palma-garcia-de-campos-07b0642b2/'
+            },
+            {
+                name: 'Viviane Silva',
+                linkedin: 'https://www.linkedin.com/in/viviane-rezende-silva-36419913a/'
+            }
         ]
     },
 
@@ -105,33 +147,47 @@ const projectsData = {
         images: ['../assets/quarto_semestre/Q&M_menu.png', '../assets/quarto_semestre/Q&M_login.png', '../assets/quarto_semestre/Q&M_sala.png', '../assets/quarto_semestre/Q&M_sala3.png', '../assets/quarto_semestre/Q&M_multipla.png', '../assets/quarto_semestre/Q&M_monstro.png'],
         skills: ['Acessibilidade', 'Figma', 'Product Discovery', 'Personas', 'React.js', 'MongoDB', 'Scrum', 'Node.js', 'Vercel'],
         fullDetails: [{
-            text: 'Em um cotidiano tão frenético, a educação não precisa ser mais um peso.',
-            style: ['bold', 'center']
-        },
-        '',
-        'Durante a infância, o lúdico é mostrado como elemento essencial para o aprendizado. Entretanto, a cada ano estudantil, a educação se torna mais engessada e, no ensino superior, com jornadas duplas e às vezes triplas, a gamificação é quase nula e a retenção diminui.',
-        '',
-        '',
-        'Larissa tem 19 anos, cursa Comércio Exterior e é bem familiarizada com tecnologia (passa mais de 6 horas por dia em telas). Trabalha e estuda e, apesar da sua personalidade comunicativa, possui dificuldade em interagir com colegas de turma que estão igualmente cansados da rotina monótona e se veem como rivais por conta da pressão profissional. É adepta de jogos de interpretação (RPG) e está aberta a novas ferramentas na educação.',
-        'Felipe é um professor de tecnologia de 42 anos e também possui alta familiaridade com tecnologia por causa da profissão (mais de 6 horas por dia). Costuma usar ferramentas tradicionais como slides em suas aulas e busca métodos para torná-las mais dinâmicas e interativas; porém, seus alunos parecem constantemente desanimados, competitivos e com diferentes níveis de dedicação, principalmente nas turmas iniciais. Também se mostra aberto à utilização de novas tecnologias para aumentar o engajamento.',
-        '',
-        '',
-        'Após realizar uma pesquisa com 47 estudantes e professores da instituição, identificamos as duas personas da aplicação: Larissa e Felipe. Ambos ressaltaram a dificuldade de engajamento e socialização no ensino superior e, pensando nisso, surgiu o Questões e Masmorras.',
-        'O Questões e Masmorras é uma aplicação inspirada em elementos de RPG de mesa voltada ao contexto educacional. Seu principal objetivo é proporcionar aos alunos e professores uma ferramenta para tornar as aulas mais dinâmicas e envolventes. A plataforma permite que o professor cadastre desafios (questões de múltipla escolha, desafios em grupo e individuais) e crie uma narrativa dinâmica para ser vivida pela turma. Em sala de aula, os alunos acessam a aventura e participam ativamente da experiência pedagógica.',
-        '',
-        '',
+                text: 'Em um cotidiano tão frenético, a educação não precisa ser mais um peso.',
+                style: ['bold', 'center']
+            },
+            '',
+            'Durante a infância, o lúdico é mostrado como elemento essencial para o aprendizado. Entretanto, a cada ano estudantil, a educação se torna mais engessada e, no ensino superior, com jornadas duplas e às vezes triplas, a gamificação é quase nula e a retenção diminui.',
+            '',
+            '',
+            'Larissa tem 19 anos, cursa Comércio Exterior e é bem familiarizada com tecnologia (passa mais de 6 horas por dia em telas). Trabalha e estuda e, apesar da sua personalidade comunicativa, possui dificuldade em interagir com colegas de turma que estão igualmente cansados da rotina monótona e se veem como rivais por conta da pressão profissional. É adepta de jogos de interpretação (RPG) e está aberta a novas ferramentas na educação.',
+            'Felipe é um professor de tecnologia de 42 anos e também possui alta familiaridade com tecnologia por causa da profissão (mais de 6 horas por dia). Costuma usar ferramentas tradicionais como slides em suas aulas e busca métodos para torná-las mais dinâmicas e interativas; porém, seus alunos parecem constantemente desanimados, competitivos e com diferentes níveis de dedicação, principalmente nas turmas iniciais. Também se mostra aberto à utilização de novas tecnologias para aumentar o engajamento.',
+            '',
+            '',
+            'Após realizar uma pesquisa com 47 estudantes e professores da instituição, identificamos as duas personas da aplicação: Larissa e Felipe. Ambos ressaltaram a dificuldade de engajamento e socialização no ensino superior e, pensando nisso, surgiu o Questões e Masmorras.',
+            'O Questões e Masmorras é uma aplicação inspirada em elementos de RPG de mesa voltada ao contexto educacional. Seu principal objetivo é proporcionar aos alunos e professores uma ferramenta para tornar as aulas mais dinâmicas e envolventes. A plataforma permite que o professor cadastre desafios (questões de múltipla escolha, desafios em grupo e individuais) e crie uma narrativa dinâmica para ser vivida pela turma. Em sala de aula, os alunos acessam a aventura e participam ativamente da experiência pedagógica.',
+            '',
+            '',
             'Este projeto foi desenvolvido no quarto semestre (2º semestre de 2025) do curso de Desenvolvimento de Software Multiplataforma na Fatec Zona Leste. A interface foi prototipada no Figma após um processo de Product Discovery que incluiu pesquisa com o público-alvo, construção de personas e reuniões de validação com stakeholders. Adotamos o Scrum como metodologia ágil e utilizamos React.js, Node.js, MongoDB e Vercel para o desenvolvimento e o deploy. Além disso, garantimos a acessibilidade da aplicação aplicando diretrizes técnicas validadas via extensão WAVE, biblioteca axe-core e integração com o VLibras.',
             'Meu papel no projeto: fiquei responsável pela etapa de Product Discovery, conduzindo a criação das personas e a apresentação de validação com os stakeholders. Também liderei a elaboração da documentação funcional e a adequação do projeto às normas de acessibilidade web.',
-     
+
             ''
-    ],
+        ],
         link: 'https://github.com/Lucas-Gatto/Questoes-e-Masmorras',
-        integrantes: [
-            { name: 'Felipe da Silva Moreno', linkedin: 'https://www.linkedin.com/in/felipe-moreno99/' },
-            { name: 'Lucas Gatto', linkedin: 'https://www.linkedin.com/in/lucas-gatto-3870372b7/' },
-            { name: 'Milene Santos', linkedin: 'https://www.linkedin.com/in/milene-santos/' },
-            { name: 'Ricardo Campos', linkedin: 'https://www.linkedin.com/in/ricardo-palma-garcia-de-campos-07b0642b2/' },
-            { name: 'Viviane Silva', linkedin: 'https://www.linkedin.com/in/viviane-rezende-silva-36419913a/' }
+        integrantes: [{
+                name: 'Felipe da Silva Moreno',
+                linkedin: 'https://www.linkedin.com/in/felipe-moreno99/'
+            },
+            {
+                name: 'Lucas Gatto',
+                linkedin: 'https://www.linkedin.com/in/lucas-gatto-3870372b7/'
+            },
+            {
+                name: 'Milene Santos',
+                linkedin: 'https://www.linkedin.com/in/milene-santos/'
+            },
+            {
+                name: 'Ricardo Campos',
+                linkedin: 'https://www.linkedin.com/in/ricardo-palma-garcia-de-campos-07b0642b2/'
+            },
+            {
+                name: 'Viviane Silva',
+                linkedin: 'https://www.linkedin.com/in/viviane-rezende-silva-36419913a/'
+            }
         ]
     },
 
@@ -139,12 +195,12 @@ const projectsData = {
         title: 'EcoBalance Mobile',
         period: '5º semestre · Mobile · Finalizado',
         description: 'Versão Mobile do EcoBalance, sistema de rastreamento de pegada de carbono.',
-        images: ['../assets/quinto_semestre/EcoBalance_Mobile_Menu.png', '../assets/quinto_semestre/EcoBalance_Mobile_Dieta.png', '../assets/quinto_semestre/EcoBalance_Mobile_Gas.png', '../assets/quinto_semestre/EcoBalance_Mobile_Conquista.png', '../assets/quinto_semestre/EcoBalance_Mobile_Resultado.png', '../assets/quinto_semestre/EcoBalance_Mobile_Graficos.png', '../assets/quinto_semestre/EcoBalance_Mobile_ConquistaGraficos.jpg',],
+        images: ['../assets/quinto_semestre/EcoBalance_Mobile_Menu.png', '../assets/quinto_semestre/EcoBalance_Mobile_Dieta.png', '../assets/quinto_semestre/EcoBalance_Mobile_Gas.png', '../assets/quinto_semestre/EcoBalance_Mobile_Conquista.png', '../assets/quinto_semestre/EcoBalance_Mobile_Resultado.png', '../assets/quinto_semestre/EcoBalance_Mobile_Graficos.png', '../assets/quinto_semestre/EcoBalance_Mobile_ConquistaGraficos.jpg', ],
         skills: ['React Native', 'Figma', 'Android Studio', 'MongoDB', 'Swagger UI', 'SonarQube'],
         fullDetails: [{
-            text: 'O sistema de rastreamento de pegada de carbono agora na palma da sua mão.',
-            style: ['bold', 'center']
-        },
+                text: 'O sistema de rastreamento de pegada de carbono agora na palma da sua mão.',
+                style: ['bold', 'center']
+            },
             '',
             '',
             "Para o projeto do quinto semestre (1º semestre de 2026) do curso de Desenvolvimento de Software Multiplataforma na Fatec Zona Leste, expandimos as capacidades do EcoBalance para o formato de aplicativo mobile, oferecendo uma experiência mais acessível, prática e contínua para os usuários.",
@@ -153,36 +209,75 @@ const projectsData = {
             '',
             'O aplicativo foi prototipado no Figma e desenvolvido utilizando Scrum como metodologia ágil. No desenvolvimento, utilizamos React Native, Android Studio, Node.js e MongoDB. Neste semestre, aplicamos um foco especial em segurança e qualidade de código, integrando ferramentas como bcrypt, dotenv, Swagger UI e SonarQube.',
             'Meu papel no projeto: fiquei responsável pela prototipação de UI/UX e pelo desenvolvimento front-end da aplicação móvel. Além disso, participei ativamente das reuniões de validação com stakeholders e contribuí para a construção das documentações técnicas e funcionais do sistema.',
-       
+
             ''
         ],
         link: 'https://github.com/littlerichard01/EcoBalance-mobile',
-        integrantes: [
-            { name: 'Felipe da Silva Moreno', linkedin: 'https://www.linkedin.com/in/felipe-moreno99/' },
-            { name: 'Lucas Gatto', linkedin: 'https://www.linkedin.com/in/lucas-gatto-3870372b7/' },
-            { name: 'Milene Santos', linkedin: 'https://www.linkedin.com/in/milene-santos/' },
-            { name: 'Ricardo Campos', linkedin: 'https://www.linkedin.com/in/ricardo-palma-garcia-de-campos-07b0642b2/' },
-            { name: 'Viviane Silva', linkedin: 'https://www.linkedin.com/in/viviane-rezende-silva-36419913a/' }
+        integrantes: [{
+                name: 'Felipe da Silva Moreno',
+                linkedin: 'https://www.linkedin.com/in/felipe-moreno99/'
+            },
+            {
+                name: 'Lucas Gatto',
+                linkedin: 'https://www.linkedin.com/in/lucas-gatto-3870372b7/'
+            },
+            {
+                name: 'Milene Santos',
+                linkedin: 'https://www.linkedin.com/in/milene-santos/'
+            },
+            {
+                name: 'Ricardo Campos',
+                linkedin: 'https://www.linkedin.com/in/ricardo-palma-garcia-de-campos-07b0642b2/'
+            },
+            {
+                name: 'Viviane Silva',
+                linkedin: 'https://www.linkedin.com/in/viviane-rezende-silva-36419913a/'
+            }
         ]
 
     },
 
     6: {
-        title: 'BlueWatch',
-        period: '6º semestre · Multiplataforma · Em desenvolvimento',
+        title: 'AquaMonitor',
+        period: '6º semestre · Multiplataforma · Finalizado',
         description: 'Plataforma multiplataforma de monitoramento de aquários com IoT.',
         images: ['../assets/sexto_semestre/BlueWatch.png'],
-        skills: ['Kotlin', 'IoT', 'Java', 'Figma'],
-        fullDetails: ['~ EM PROCESSO ~',
+        skills: ['Kotlin', 'IoT', 'Spring UI', 'Plano de Testes', 'Swagger UI', 'JWT', 'Compose Multiplatform'],
+        fullDetails: [{
+                text: 'Gerenciamento inteligente e monitoramento automatizado para o bem-estar aquático.',
+                style: ['bold', 'center']
+            },
             '',
             '',
+            'O gerenciamento de lojas de aquarismo exige controle rigoroso das condições ambientais e do inventário de espécimes. Realizar o acompanhamento térmico e os registros de rotinas manuais aumenta a vulnerabilidade a falhas operacionais, colocando em risco a saúde das espécies.',
+            'O AquaMonitor foi desenvolvido para centralizar a gestão e a telemetria de lojas de aquarismo. O sistema integra o controle de aquários, espécies, espécimes, compradores e registro de vendas em uma plataforma corporativa única — com foco operacional, sem atuar como e-commerce.',
+            'O grande diferencial da solução é o monitoramento em tempo real via IoT (dispositivos baseados em ESP32), que realizam a leitura da temperatura da água e transmitem os dados via protocolo MQTT para o backend. A aplicação permite a configuração de limites térmicos, agendamento de alimentações e disparo de alertas por níveis de severidade. No dashboard principal, é possível visualizar o status dos aquários ativos, itens disponíveis para venda e métricas detalhadas de cada ambiente.',
+            '',
+            '',
+            'Desenvolvido como Projeto Integrador no 6º semestre de Desenvolvimento de Software Multiplataforma na FATEC Zona Leste, o ecossistema conta com arquitetura robusta: backend em Kotlin com Spring Boot, API REST documentada no Swagger e autenticação via JWT. O frontend utiliza Kotlin Multiplatform (Compose Multiplatform), garantindo uma base de código única para Android, Desktop e Web.',
+            'Contribuições pessoais: Fiquei responsável pela modelagem de dados (DER/MER), desenvolvimento de funcionalidades full-stack (endpoints no Spring Boot e telas no Compose Multiplatform) e validação de qualidade por meio de testes caixa-preta (Swagger UI e testes de navegação/integração).',
+            ''
         ],
-        integrantes: [
-            { name: 'Felipe da Silva Moreno', linkedin: 'https://www.linkedin.com/in/felipe-moreno99/' },
-            { name: 'Lucas Gatto', linkedin: 'https://www.linkedin.com/in/lucas-gatto-3870372b7/' },
-            { name: 'Milene Santos', linkedin: 'https://www.linkedin.com/in/milene-santos/' },
-            { name: 'Ricardo Campos', linkedin: 'https://www.linkedin.com/in/ricardo-palma-garcia-de-campos-07b0642b2/' },
-            { name: 'Viviane Silva', linkedin: 'https://www.linkedin.com/in/viviane-rezende-silva-36419913a/' }
+        integrantes: [{
+                name: 'Felipe da Silva Moreno',
+                linkedin: 'https://www.linkedin.com/in/felipe-moreno99/'
+            },
+            {
+                name: 'Lucas Gatto',
+                linkedin: 'https://www.linkedin.com/in/lucas-gatto-3870372b7/'
+            },
+            {
+                name: 'Milene Santos',
+                linkedin: 'https://www.linkedin.com/in/milene-santos/'
+            },
+            {
+                name: 'Ricardo Campos',
+                linkedin: 'https://www.linkedin.com/in/ricardo-palma-garcia-de-campos-07b0642b2/'
+            },
+            {
+                name: 'Viviane Silva',
+                linkedin: 'https://www.linkedin.com/in/viviane-rezende-silva-36419913a/'
+            }
         ]
     }
 };
@@ -260,7 +355,9 @@ document.addEventListener('DOMContentLoaded', () => {
             return member.name && member.name.trim();
         });
 
-        modalMembersList.replaceChildren(...(validMembers.length ? validMembers : [{ name: 'Não informado' }]).map(member => {
+        modalMembersList.replaceChildren(...(validMembers.length ? validMembers : [{
+            name: 'Não informado'
+        }]).map(member => {
             const memberName = typeof member === 'string' ? member : member.name;
             const memberLink = typeof member === 'string' ? null : member.linkedin;
             const line = memberLink ? document.createElement('a') : document.createElement('span');

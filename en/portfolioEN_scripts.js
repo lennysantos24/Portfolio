@@ -2,7 +2,7 @@ const projectsData = {
     1: {
         title: 'Educahost',
         period: '1st semester · Website · Completed',
-        description: 'Gamified educational platform for refugee children',
+        description: 'A gamified web platform with quizzes and memory games that supports education and inclusion for refugee children in Brazil.',
         images: ['../assets/primeiro_semestre/Educahost_inicial.png', '../assets/primeiro_semestre/Educahost_game.png', '../assets/primeiro_semestre/Educahost_sobre.png'],
         skills: ['HTML', 'CSS', 'Javascript', 'Scrum', 'Figma', 'UML Diagrams'],
         fullDetails: [{
@@ -36,7 +36,7 @@ const projectsData = {
     2: {
         title: 'Sagrado Sistema',
         period: '2nd semester · Website · Completed',
-        description: 'Automation of the management system for Sagrado Neon',
+        description: 'A web system that centralizes contracts, reports, and equipment allocation for an event sign company, replacing spreadsheets and decentralized documents.',
         images: ['../assets/segundo_semestre/SagradoSistema_login.png', '../assets/segundo_semestre/SagradoSistema_menu.png', '../assets/segundo_semestre/SagradoSistema_Cliente.png', '../assets/segundo_semestre/SagradoSistema_contrato.png', '../assets/segundo_semestre/SagradoSistema_Relatorio.png'],
         skills: ['HandleBars', 'Bootstrap', 'HTML', 'CSS', 'Javascript', 'Node.js', 'MySQL', 'Figma', 'UML Diagrams', 'Scrum'],
         fullDetails: ['Sagrado Neon is a company specializing in renting and selling neon signs for events.',
@@ -59,7 +59,7 @@ const projectsData = {
     3: {
         title: 'EcoBalance',
         period: '3rd semester · Website · Completed',
-        description: 'Carbon footprint tracking system.',
+        description: 'A website that calculates individual carbon footprints across energy, transportation, gas, and food, and suggests more sustainable habits through gamification.',
         images: ['../assets/terceiro_semestre/Ecobalance_site_inicio.png', '../assets/terceiro_semestre/Ecobalance_site_login.png', '../assets/terceiro_semestre/Ecobalance_site_alimento.png', '../assets/terceiro_semestre/Ecobalance_site_transporte.png', '../assets/terceiro_semestre/Ecobalance_site_resultados.png', '../assets/terceiro_semestre/Ecobalance_site_sugestoes.png'],
         skills: ['MongoDB', 'React.js', 'Node.js', 'HTML', 'CSS', 'Javascript', 'Figma', 'UML Diagrams', 'Scrum'],
         fullDetails: [{
@@ -98,7 +98,7 @@ const projectsData = {
     4: {
         title: 'Questions and Dungeons',
         period: '4th semester · Website · Completed',
-        description: 'Gamified educational platform inspired by RPGs.',
+        description: 'A tabletop-RPG-inspired platform that makes higher education classes more engaging, developed from research with 47 students and teachers.',
         images: ['../assets/quarto_semestre/Q&M_menu.png', '../assets/quarto_semestre/Q&M_login.png', '../assets/quarto_semestre/Q&M_sala.png', '../assets/quarto_semestre/Q&M_sala3.png', '../assets/quarto_semestre/Q&M_multipla.png', '../assets/quarto_semestre/Q&M_monstro.png'],
         skills: ['Accessibility', 'Figma', 'Product Discovery', 'Personas', 'React.js', 'MongoDB', 'Scrum', 'Node.js', 'Vercel'],
         fullDetails: [{
@@ -134,7 +134,7 @@ const projectsData = {
     5: {
         title: 'EcoBalance Mobile',
         period: '5th semester · Mobile · Completed',
-        description: 'Mobile version of the carbon footprint tracking system.',
+        description: 'The EcoBalance mobile version of the carbon footprint tracking system.',
         images: ['../assets/quinto_semestre/EcoBalance_Mobile_Menu.png', '../assets/quinto_semestre/EcoBalance_Mobile_Dieta.png', '../assets/quinto_semestre/EcoBalance_Mobile_Gas.png', '../assets/quinto_semestre/EcoBalance_Mobile_Conquista.png', '../assets/quinto_semestre/EcoBalance_Mobile_Resultado.png', '../assets/quinto_semestre/EcoBalance_Mobile_Graficos.png', '../assets/quinto_semestre/EcoBalance_Mobile_ConquistaGraficos.jpg'],
         skills: ['React Native', 'Figma', 'Android Studio', 'MongoDB', 'Swagger UI', 'SonarQube'],
         fullDetails: [{
@@ -162,12 +162,33 @@ const projectsData = {
     },
 
     6: {
-        title: 'BlueWatch',
-        period: '6th semester · Multiplatform · In development',
-        description: 'Cross-platform aquarium monitoring platform with IoT.',
+        title: 'AquaMonitor',
+        period: '6th semester · Multiplatform · Completed',
+        description: 'A cross-platform aquarium monitoring platform powered by IoT.',
         images: ['../assets/sexto_semestre/BlueWatch.png'],
-        skills: ['Kotlin', 'IoT', 'Java', 'Figma'],
-        fullDetails: ['~ IN PROGRESS ~']
+        skills: ['Kotlin', 'IoT', 'Spring UI', 'Test Plan', 'Swagger UI', 'JWT', 'Compose Multiplatform'],
+        fullDetails: [{
+            text: 'Smart management and automated monitoring for aquatic wellbeing.',
+            style: ['bold', 'center']
+        },
+            '',
+            '',
+            'Aquarium store management requires strict control of environmental conditions and specimen inventory. Thermal monitoring and manual routine records increase exposure to operational failures that may put species’ health at risk.',
+            'AquaMonitor was developed to centralize the management and telemetry of aquarium stores. The system integrates aquarium, species, specimen, customer, and sales record control into a single corporate platform, with an operational focus and no e-commerce functionality.',
+            'The solution’s key differentiator is real-time IoT monitoring through ESP32-based devices that measure water temperature and transmit data to the backend through the MQTT protocol. The application allows thermal limits to be configured, feeding schedules to be set, and alerts to be triggered according to severity levels. From the main dashboard, users can view the status of active aquariums, items available for sale, and detailed metrics for each environment.',
+            '',
+            '',
+            'Developed as an Integrative Project during the 6th semester of the Multiplatform Software Development program at FATEC Zona Leste, the ecosystem has a robust architecture: a Kotlin backend with Spring Boot, a REST API documented in Swagger, and JWT authentication. The frontend uses Kotlin Multiplatform (Compose Multiplatform), providing a shared codebase for Android, desktop, and web.',
+            'Personal contributions: I was responsible for data modeling (ER/MER), full-stack feature development (Spring Boot endpoints and Compose Multiplatform screens), and quality validation through black-box tests (Swagger UI and navigation/integration tests).',
+            ''
+        ],
+        integrantes: [
+            { name: 'Felipe da Silva Moreno', linkedin: 'https://www.linkedin.com/in/felipe-moreno99/' },
+            { name: 'Lucas Gatto', linkedin: 'https://www.linkedin.com/in/lucas-gatto-3870372b7/' },
+            { name: 'Milene Santos', linkedin: 'https://www.linkedin.com/in/milene-santos/' },
+            { name: 'Ricardo Campos', linkedin: 'https://www.linkedin.com/in/ricardo-palma-garcia-de-campos-07b0642b2/' },
+            { name: 'Viviane Silva', linkedin: 'https://www.linkedin.com/in/viviane-rezende-silva-36419913a/' }
+        ]
     }
 };
 
