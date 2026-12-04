@@ -241,8 +241,8 @@ const projectsData = {
         title: 'AquaMonitor',
         period: '6º semestre · Multiplataforma · Finalizado',
         description: 'Plataforma multiplataforma de monitoramento de aquários com IoT.',
-        images: ['../assets/sexto_semestre/BlueWatch.png'],
-        skills: ['Kotlin', 'IoT', 'Spring UI', 'Plano de Testes', 'Swagger UI', 'JWT', 'Compose Multiplatform'],
+        images: ['../assets/sexto_semestre/Aquamonitor_login.png', '../assets/sexto/semestre/Aquamonitor_dashboard.png', '../assets/sexto_semestre/AquaMonitor_aquarios.png', '../assets/sexto_semestre/Aquamonitor_venda.png', '../assets/sexto_semestre/Aquamonitor_monitoramento.png'],
+        skills: ['Kotlin', 'IoT', 'Spring UI', 'Plano de Testes', 'Swagger UI', 'JWT', 'ESP-32', 'Wokwi'],
         fullDetails: [{
                 text: 'Gerenciamento inteligente e monitoramento automatizado para o bem-estar aquático.',
                 style: ['bold', 'center']
