@@ -165,7 +165,7 @@ const projectsData = {
         title: 'AquaMonitor',
         period: '6th semester · Multiplatform · Completed',
         description: 'A cross-platform aquarium monitoring platform powered by IoT.',
-        images: ['../assets/sexto_semestre/Aquamonitor_login.png', '../assets/sexto/semestre/Aquamonitor_dashboard.png', '../assets/sexto_semestre/AquaMonitor_aquarios.png', '../assets/sexto_semestre/Aquamonitor_venda.png', '../assets/sexto_semestre/Aquamonitor_monitoramento.png'],
+        images: ['../assets/sexto_semestre/Aquamonitor_login.png', '../assets/sexto_semestre/Aquamonitor_dashboard.png', '../assets/sexto_semestre/Aquamonitor_aquarios.png', '../assets/sexto_semestre/Aquamonitor_venda.png', '../assets/sexto_semestre/Aquamonitor_monitoramento.jpeg'],
         skills: ['Kotlin', 'IoT', 'Spring UI', 'Test Plan', 'Swagger UI', 'JWT', 'ESP-32', 'Wokwi'],
         fullDetails: [{
             text: 'Smart management and automated monitoring for aquatic wellbeing.',
